@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Skin Customizer"
+  short_description: "Customize Codex themes safely"
+  default_prompt: "Use $codex-skin-customizer to customize Codex with a preview-confirmed theme."
